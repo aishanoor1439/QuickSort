@@ -1,0 +1,7 @@
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\bin\Debug\QuickSort.exe.config
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\bin\Debug\QuickSort.exe
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\bin\Debug\QuickSort.pdb
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\obj\Debug\QuickSort.csproj.AssemblyReference.cache
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\obj\Debug\QuickSort.csproj.CoreCompileInputs.cache
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\obj\Debug\QuickSort.exe
+C:\Users\aisha_ppxjc2l\source\repos\QuickSort\obj\Debug\QuickSort.pdb
